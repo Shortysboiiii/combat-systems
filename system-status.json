@@ -1,0 +1,14 @@
+{
+  "tier": "Tier 1",
+  "arc": "None",
+  "status": {
+    "collapse": false,
+    "emotionalTerrain": "Neutral",
+    "badgeUnlocked": false
+  },
+  "operator": {
+    "name": "Short",
+    "mode": "Solo",
+    "lastUpdate": "2025-08-28T15:20:00"
+  }
+}
